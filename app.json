@@ -2,7 +2,7 @@
   "expo": {
     "name": "Độ Nhạy Free Fire AI Pro 2026",
     "slug": "ff-sensitivity-pro",
-    "version": "1.0.8",
+    "version": "1.0.9",
     "icon": "./assets/icon.png",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
@@ -15,11 +15,11 @@
     },
     "ios": {
       "supportsTablet": true,
-      "buildNumber": "8"
+      "buildNumber": "9"
     },
     "android": {
       "package": "com.ffpro.sensitivity",
-      "versionCode": 8,
+      "versionCode": 9,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#090B11"

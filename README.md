@@ -1,6 +1,6 @@
 # 🎯 ĐỘ NHẠY FREE FIRE AI PRO 2026
 
-[![Download APK](https://img.shields.io/badge/Tải_Ngay_Bản_APK-v1.0.6-FF6B00?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Thinhduong988/App-nh-y/releases/tag/v1.0.6)
+[![Download APK](https://img.shields.io/badge/Tải_Ngay_Bản_APK-v1.0.9-FF6B00?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Thinhduong988/App-nh-y/releases/tag/v1.0.9)
 [![OB47 Meta](https://img.shields.io/badge/Free_Fire-OB47_Meta-FFBB00?style=for-the-badge)](https://github.com/Thinhduong988/App-nh-y)
 [![Garena Wiki](https://img.shields.io/badge/Wiki_Free_Fire-wiki.ff.garena.vn-00F0FF?style=for-the-badge)](https://wiki.ff.garena.vn/)
 [![GG Game Space](https://img.shields.io/badge/GG_Game_Space-Gaming_Phone_HUD-00FFA3?style=for-the-badge)](https://github.com/Thinhduong988/App-nh-y)
@@ -12,7 +12,8 @@
 ## 📲 Tải File Cài Đặt (Android APK)
 
 Bạn có thể tải các phiên bản phát hành chính thức tại mục **[Releases](https://github.com/Thinhduong988/App-nh-y/releases)**:
-- 🚀 **Bản v1.0.6 (Mới Nhất - Fix Lỗi Văng App + Thêm Nhạc & Wiki Free Fire)**: [Do_Nhay_Free_Fire_AI_Pro_v1.0.6.apk](https://github.com/Thinhduong988/App-nh-y/releases/download/v1.0.6/Do_Nhay_Free_Fire_AI_Pro_v1.0.6.apk) (~62MB)
+- 🚀 **Bản v1.0.9 (Giao diện 4 tab, chọn hãng trước khi tìm máy, thêm preset tham khảo cho dòng máy mới)**: [Do_Nhay_Free_Fire_AI_Pro_v1.0.9.apk](https://github.com/Thinhduong988/App-nh-y/releases/download/v1.0.9/Do_Nhay_Free_Fire_AI_Pro_v1.0.9.apk) (kích thước cập nhật sau khi build)
+- 📦 **Bản v1.0.6 (Fix lỗi văng app + thêm nhạc & Wiki Free Fire)**: [Do_Nhay_Free_Fire_AI_Pro_v1.0.6.apk](https://github.com/Thinhduong988/App-nh-y/releases/download/v1.0.6/Do_Nhay_Free_Fire_AI_Pro_v1.0.6.apk) (~62MB)
 - 📦 **Bản v1.0.5 (GG Game Space HUD & Nút Nổi Hình Tròn)**: [Do_Nhay_Free_Fire_AI_Pro_v1.0.5.apk](https://github.com/Thinhduong988/App-nh-y/releases/download/v1.0.5/Do_Nhay_Free_Fire_AI_Pro_v1.0.5.apk) (~62MB)
 - 📦 **Bản v1.0.4 (Tích hợp Nút nổi phủ màn hình Free Fire)**: [Do_Nhay_Free_Fire_AI_Pro_v1.0.4.apk](https://github.com/Thinhduong988/App-nh-y/releases/download/v1.0.4/Do_Nhay_Free_Fire_AI_Pro_v1.0.4.apk) (~62MB)
 - 📦 **Bản v1.0.3 (Giao Diện Cyber Esports & AI 5.0)**: [Do_Nhay_Free_Fire_AI_Pro_v1.0.3.apk](https://github.com/Thinhduong988/App-nh-y/releases/download/v1.0.3/Do_Nhay_Free_Fire_AI_Pro_v1.0.3.apk) (~62MB)

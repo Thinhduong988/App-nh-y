@@ -1,5 +1,5 @@
-// BẢNG MÀU iOS DESIGN SYSTEM v1.0.8 (DARK NAVY OLED + ACCENT THEMES)
-export const APP_VERSION = '1.0.8';
+// BẢNG MÀU iOS DESIGN SYSTEM v1.0.9 (DARK NAVY OLED + ACCENT THEMES)
+export const APP_VERSION = '1.0.9';
 
 export const THEME_ACCENTS = {
   green: {

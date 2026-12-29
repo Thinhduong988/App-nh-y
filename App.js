@@ -1186,8 +1186,11 @@ Từ App Độ Nhạy Free Fire Pro v${CURRENT_APP_VERSION}`;
                           activeOpacity={0.85}
                           style={styles.brandItemCard}
                           onPress={() => {
+                            // Luồng tra cứu: chọn hãng trước, sau đó mới lọc tên máy của hãng đó.
                             setSelectedBrand(item.name);
-                            setSensSubScreen('SubSeriesList');
+                            setSelectedSubSeries('All');
+                            setDeviceSearchQuery('');
+                            setSensSubScreen('DeviceList');
                           }}>
                           <View style={styles.brandCardLeft}>
                             <View style={styles.brandIconCircle}>
@@ -1264,13 +1267,20 @@ Từ App Độ Nhạy Free Fire Pro v${CURRENT_APP_VERSION}`;
             <View style={styles.tabContent}>
               <TouchableOpacity
                 style={styles.backButtonRow}
-                onPress={() => setSensSubScreen('SubSeriesList')}>
+                onPress={() => {
+                  setDeviceSearchQuery('');
+                  setSensSubScreen('BrandList');
+                }}>
                 <Text style={[styles.backButtonIcon, { color: activeAccent.bright }]}>‹</Text>
-                <Text style={styles.backButtonText}>Quay lại phân khúc máy</Text>
+                <Text style={styles.backButtonText}>Quay lại chọn hãng</Text>
               </TouchableOpacity>
 
-              <Text style={styles.screenMainTitle}>Danh Sách Máy ({filteredData.length})</Text>
-              <Text style={styles.screenSubTitle}>Đã qua kiểm thử thực tế phòng tập Esports:</Text>
+              <View style={styles.screenHeaderBlock}>
+                <Text style={styles.screenMainTitle}>{selectedBrand} • Danh sách máy</Text>
+                <Text style={styles.screenSubTitle}>
+                  Đã chọn hãng {selectedBrand}. Nhập tên máy để tìm cấu hình phù hợp.
+                </Text>
+              </View>
 
               <View style={styles.searchContainer}>
                 <Text style={styles.searchIcon}>🔍</Text>
@@ -1953,12 +1963,6 @@ Từ App Độ Nhạy Free Fire Pro v${CURRENT_APP_VERSION}`;
       label: 'Tạo 5D',
       matches: ['GeneratorTab', 'AiCoachTab'],
     },
-    {
-      key: 'TrainingHudTab',
-      icon: '🎮',
-      label: 'Tập Kéo',
-      matches: ['TrainingHudTab', 'AimTrainerTab', 'HudDpiTab'],
-    },
     { key: 'AccountTab', icon: '👤', label: 'Tài Khoản', matches: ['AccountTab'] },
   ];
 
@@ -2014,36 +2018,34 @@ Từ App Độ Nhạy Free Fire Pro v${CURRENT_APP_VERSION}`;
         </View>
       </Modal>
 
-      {/* Bottom Navigation Bar (Figma iOS 5-tab bar with top accent indicator) */}
-      {!(activeTab === 'TrainingHudTab' && isLandscapeMode) && (
-        <View style={styles.bottomBar}>
-          {navItems.map((tab) => {
-            const isActive = tab.matches.includes(activeTab);
-            return (
-              <TouchableOpacity
-                key={tab.key}
-                activeOpacity={0.85}
-                style={styles.navItem}
-                onPress={() => handleTabSwitch(tab.key)}>
-                <View
-                  style={[
-                    styles.navIndicator,
-                    isActive && { backgroundColor: activeAccent.primary },
-                  ]}
-                />
-                <Text style={[styles.navIcon, isActive && { opacity: 1 }]}>{tab.icon}</Text>
-                <Text
-                  style={[
-                    styles.navLabel,
-                    isActive && { color: activeAccent.bright, fontWeight: '800' },
-                  ]}>
-                  {tab.label}
-                </Text>
-              </TouchableOpacity>
-            );
-          })}
-        </View>
-      )}
+      {/* Bottom Navigation Bar (4 tabs, matching the user's current Figma direction) */}
+      <View style={styles.bottomBar}>
+        {navItems.map((tab) => {
+          const isActive = tab.matches.includes(activeTab);
+          return (
+            <TouchableOpacity
+              key={tab.key}
+              activeOpacity={0.85}
+              style={styles.navItem}
+              onPress={() => handleTabSwitch(tab.key)}>
+              <View
+                style={[
+                  styles.navIndicator,
+                  isActive && { backgroundColor: activeAccent.primary },
+                ]}
+              />
+              <Text style={[styles.navIcon, isActive && { opacity: 1 }]}>{tab.icon}</Text>
+              <Text
+                style={[
+                  styles.navLabel,
+                  isActive && { color: activeAccent.bright, fontWeight: '800' },
+                ]}>
+                {tab.label}
+              </Text>
+            </TouchableOpacity>
+          );
+        })}
+      </View>
 
       {/* MODAL 1: SAVE CONFIG */}
       <Modal visible={isSaveModalVisible} transparent animationType="fade">
@@ -3571,28 +3573,31 @@ const styles = StyleSheet.create({
     fontWeight: '800',
   },
 
-  // BOTTOM NAVIGATION BAR (Figma iOS 5-Tab Bar)
+  // BOTTOM NAVIGATION BAR (Figma iOS 4-Tab Bar)
   bottomBar: {
     flexDirection: 'row',
+    minHeight: 72,
     backgroundColor: 'rgba(13, 17, 27, 0.96)',
     borderTopWidth: 1,
     borderTopColor: COLORS.glassBorderHighlight,
     paddingBottom: Platform.OS === 'ios' ? 20 : 10,
-    paddingTop: 2,
-    paddingHorizontal: 6,
+    paddingTop: 5,
+    paddingHorizontal: 12,
+    justifyContent: 'space-around',
   },
   navItem: {
     flex: 1,
     alignItems: 'center',
     justifyContent: 'center',
     paddingBottom: 4,
+    marginHorizontal: 3,
   },
   navIndicator: {
-    width: 28,
+    width: 24,
     height: 3,
     borderRadius: 2,
     backgroundColor: 'transparent',
-    marginBottom: 6,
+    marginBottom: 5,
   },
   navIcon: {
     fontSize: 18,
